@@ -1,0 +1,91 @@
+[
+  {
+    "title": "Getting started",
+    "sections": [
+      {
+        "title": "Start here",
+        "content": "Welcome to the documentation! This guide will help you get started with our platform.\n\n**What you'll learn:**\n\n- How to create your first project\n- Understanding the basic concepts\n- Setting up your workspace\n\n**Quick tip:** Press `Cmd + K` to open the command palette at any time."
+      },
+      {
+        "title": "What is a block?",
+        "content": "Everything in our system is a block. Text, images, code, tables — they're all blocks that you can move and customize.\n\n**Types of blocks:**\n\n- Text blocks for paragraphs and headings\n- Media blocks for images, videos, and files\n- Database blocks for structured data\n- Embed blocks for external content\n\n**Moving blocks:**\n\nDrag the `⋮⋮` handle on the left to reorder blocks. You can also use `Cmd + Shift + ↑/↓` to move blocks up or down."
+      },
+      {
+        "title": "Create a page",
+        "content": "Pages are containers for your content. Each page can contain unlimited blocks and nested sub-pages.\n\n**To create a new page:**\n\n- Click `+ New page` in the sidebar\n- Or press `Cmd + N` anywhere\n- Or type `/page` in any text block\n\n**Page properties:**\n\n- Icon: Click the emoji to change\n- Cover: Add a banner image\n- Title: The page name shown in sidebar"
+      },
+      {
+        "title": "Create a subpage",
+        "content": "Subpages help you organize related content hierarchically.\n\n**Creating subpages:**\n\n- Hover over a page in the sidebar and click `+`\n- Type `/subpage` inside any page\n- Drag any page onto another to nest it\n\n**Navigation:**\n\nUse breadcrumbs at the top of each page to navigate the hierarchy. Click any parent to jump directly to it."
+      }
+    ]
+  },
+  {
+    "title": "Workspace & sidebar",
+    "sections": [
+      {
+        "title": "Sidebar basics",
+        "content": "The sidebar is your navigation hub. It shows all your pages, favorites, and shared content.\n\n**Sidebar sections:**\n\n- **Favorites:** Quick access to pinned pages\n- **Private:** Your personal pages\n- **Shared:** Pages shared with teammates\n- **Trash:** Recently deleted items\n\n**Collapsing:** Click the `«` button or press `Cmd + \\` to toggle the sidebar."
+      },
+      {
+        "title": "Search & quick find",
+        "content": "Find anything instantly with our powerful search.\n\n**Using search:**\n\nPress `Cmd + P` to open quick find. Start typing to search across:\n\n- Page titles\n- Page content\n- Comments\n- People\n\n**Search operators:**\n\n- `in:page-name` — Search within a specific page\n- `created:today` — Filter by creation date\n- `from:@username` — Filter by author"
+      },
+      {
+        "title": "Customizing workspace",
+        "content": "Personalize your workspace to match your workflow.\n\n**Settings you can change:**\n\n- **Appearance:** Light, dark, or system theme\n- **Default page width:** Full or centered\n- **Start page:** Which page opens first\n- **Sidebar items:** Show/hide sections\n\nNavigate to `Settings & members` in the sidebar to access these options."
+      }
+    ]
+  },
+  {
+    "title": "Pages & blocks",
+    "sections": [
+      {
+        "title": "Text formatting",
+        "content": "Rich text formatting helps you structure your content.\n\n**Inline formatting:**\n\n- `Cmd + B` — **Bold**\n- `Cmd + I` — *Italic*\n- `Cmd + U` — Underline\n- `Cmd + Shift + S` — ~~Strikethrough~~\n- `Cmd + E` — `Inline code`\n\n**Block formatting:**\n\nType `/` to see all block types:\n- `/h1`, `/h2`, `/h3` — Headings\n- `/bullet` — Bulleted list\n- `/number` — Numbered list\n- `/toggle` — Toggle list\n- `/quote` — Quote block"
+      },
+      {
+        "title": "Code blocks",
+        "content": "Code blocks support syntax highlighting for 50+ languages.\n\n**Creating code blocks:**\n\nType `/code` or use triple backticks:\n\n```javascript\nfunction greet(name) {\n  return `Hello, ${name}!`;\n}\n```\n\n**Features:**\n\n- Language selector in top right\n- Copy button for quick copying\n- Line numbers (optional)\n- Word wrap toggle"
+      },
+      {
+        "title": "Media & embeds",
+        "content": "Embed rich media directly in your pages.\n\n**Supported media:**\n\n- Images: PNG, JPG, GIF, SVG\n- Videos: MP4, YouTube, Vimeo\n- Audio: MP3, WAV, Spotify\n- Files: PDF, documents, spreadsheets\n\n**Embedding external content:**\n\nUse `/embed` and paste a URL to embed:\n- Figma designs\n- Google Docs\n- GitHub repos\n- Twitter posts\n- And 500+ more integrations"
+      }
+    ]
+  },
+  {
+    "title": "Databases",
+    "sections": [
+      {
+        "title": "What is a database?",
+        "content": "Databases are structured collections of pages with properties.\n\n**Think of it as:**\n\nA spreadsheet where each row is a full page. You get the organization of a spreadsheet with the flexibility of documents.\n\n**Use cases:**\n\n- Project management\n- Content calendars\n- Bug tracking\n- Meeting notes\n- CRM\n- Personal wikis"
+      },
+      {
+        "title": "Database views",
+        "content": "View your data in multiple ways without changing the underlying structure.\n\n**Available views:**\n\n- **Table:** Spreadsheet-like grid\n- **Board:** Kanban-style columns\n- **List:** Compact list view\n- **Calendar:** Date-based layout\n- **Gallery:** Visual card grid\n- **Timeline:** Gantt-style view\n\n**Creating views:**\n\nClick `+ Add view` at the top of any database to create a new view with its own filters and sorts."
+      },
+      {
+        "title": "Properties & formulas",
+        "content": "Properties define the structure of your database items.\n\n**Property types:**\n\n- Text, Number, Select, Multi-select\n- Date, Person, Files & media\n- Checkbox, URL, Email, Phone\n- Formula, Relation, Rollup\n\n**Formula examples:**\n\n```\n// Days until deadline\ndateBetween(prop(\"Due Date\"), now(), \"days\")\n\n// Full name\nprop(\"First Name\") + \" \" + prop(\"Last Name\")\n\n// Status color\nif(prop(\"Done\"), \"🟢\", \"🔴\")\n```"
+      }
+    ]
+  },
+  {
+    "title": "Sharing & collaboration",
+    "sections": [
+      {
+        "title": "Share your work",
+        "content": "Collaborate with others by sharing pages and workspaces.\n\n**Sharing options:**\n\n- **Invite to workspace:** Full member access\n- **Share to web:** Public read-only link\n- **Share with individuals:** Email-based sharing\n\n**Permission levels:**\n\n- `Full access` — Can edit and share\n- `Can edit` — Can edit, cannot share\n- `Can comment` — Can view and comment\n- `Can view` — Read-only access"
+      },
+      {
+        "title": "Comments & mentions",
+        "content": "Communicate with your team directly in context.\n\n**Adding comments:**\n\n- Select text and click `Comment`\n- Click the speech bubble on any block\n- Type `[[` to link to pages\n\n**Mentioning people:**\n\nType `@` followed by a name to mention someone. They'll receive a notification.\n\n**Resolving comments:**\n\nClick `Resolve` to mark a comment thread as complete. Resolved comments are hidden but not deleted."
+      },
+      {
+        "title": "Version history",
+        "content": "Track changes and restore previous versions.\n\n**Accessing history:**\n\nClick `•••` in the top right, then `Page history`.\n\n**What's tracked:**\n\n- All text changes\n- Block additions and deletions\n- Property changes\n- Who made each change\n\n**Restoring versions:**\n\nClick any snapshot to preview it, then `Restore` to revert. This creates a new snapshot, so you can always undo."
+      }
+    ]
+  }
+]
